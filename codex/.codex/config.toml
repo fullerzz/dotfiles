@@ -1,10 +1,10 @@
-model = "gpt-6.2-sol"
+model = "gpt-6.2-astra"
 review_model = "gpt-6.2-astra"
 model_verbosity = "low"
 model_reasoning_summary = "auto"
 approval_policy = "on-request"
 sandbox_mode = "workspace-write"
-model_reasoning_effort = "xhigh"
+model_reasoning_effort = "medium"
 personality = "pragmatic"
 notify = [
   "/Users/zachfuller/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient",
@@ -287,6 +287,15 @@ trust_level = "trusted"
 [projects."/Users/zachfuller/Code/Misc/executor-app-forgejo"]
 trust_level = "trusted"
 
+[projects."/Users/zachfuller/Code/Rust/hex"]
+trust_level = "trusted"
+
+[projects."/private/tmp/claude-501/-Users-zachfuller-Code-Misc-herdr-zstack/121dfa44-b2e1-46e5-aa2a-a9b984d5622f/scratchpad/hz46-codex"]
+trust_level = "trusted"
+
+[projects."/Users/zachfuller/Code/Misc/herdr-mod-inbox"]
+trust_level = "trusted"
+
 [mcp_servers.context7]
 command = "bunx"
 args = ["-y", "@upstash/context7-mcp"]
@@ -328,10 +337,11 @@ NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1111.21308"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/zachfuller/.codex/plugins/cache/openai-bundled/browser/26.1111.21308/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1117.41037"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/zachfuller/.codex/plugins/cache/openai-bundled/browser/26.1117.41037/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
 SKY_CUA_SERVICE_PATH = "/Users/zachfuller/.codex/computer-use/Codex Computer Use.app"
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
 
 [mcp_servers.obscura]
 command = "obscura"
@@ -358,37 +368,6 @@ CAMOFOX_BASE_URL = "http://127.0.0.1:9377"
 [mcp_servers.plannotator-inbox]
 command = "plannotator"
 args = ["inbox", "mcp"]
-
-[mcp_servers.ai-memory]
-url = "http://127.0.0.1:49374/mcp"
-default_tools_approval_mode = "approve"
-
-[mcp_servers.ai-memory.http_headers]
-Authorization = "Bearer 57e629bcb4a5e3d9c4fa7a377d6ca901374490b910db5e8e7739eadd6b9ceb40"
-
-[mcp_servers.ai-memory.tools.memory_delete_page]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_feedback]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_forget_sweep]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_handoff_accept]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_handoff_cancel]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_message_cancel]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_message_pop]
-approval_mode = "prompt"
-
-[mcp_servers.ai-memory.tools.memory_restore_page]
-approval_mode = "prompt"
 
 [mcp_servers.atuin]
 command = "/opt/homebrew/bin/atuin"
@@ -429,7 +408,7 @@ enabled = true
 enabled = true
 
 [plugins."agent-status-bubble@agent-status-bubble"]
-enabled = true
+enabled = false
 
 [plugins."visualize@openai-bundled"]
 enabled = true
@@ -525,15 +504,15 @@ trusted_hash = "sha256:f79c8de133c1109b841f9835a9d032231900a0d96ecf5f6d1866132df
 
 [hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:session_start:0:0"]
 trusted_hash = "sha256:defea43402fc8edba23234c694a1117cf80efc2da38968a40a1004cd9d63f725"
-trusted_content_hash = "sha256:a0efee48a77d1aa4a657fb21bb1f387a66f5fd8ddc31e59ae4f13dd486e9a793"
+trusted_content_hash = "sha256:e60118ff72a4f1aa14363ff002e44b4d7b65f2ad93977d5fae485484570b7d3c"
 
 [hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:user_prompt_submit:0:0"]
 trusted_hash = "sha256:5aa5ec474e0bb546f207794993b37fdf7507e54a64e09216be164c5b7b42a197"
-trusted_content_hash = "sha256:a0efee48a77d1aa4a657fb21bb1f387a66f5fd8ddc31e59ae4f13dd486e9a793"
+trusted_content_hash = "sha256:e60118ff72a4f1aa14363ff002e44b4d7b65f2ad93977d5fae485484570b7d3c"
 
 [hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:subagent_start:0:0"]
 trusted_hash = "sha256:5b2c1dfa8c7ecc5e8881c8e69479f65d46ed727e0bc5b8e7b4553cee9e5c3daf"
-trusted_content_hash = "sha256:a0efee48a77d1aa4a657fb21bb1f387a66f5fd8ddc31e59ae4f13dd486e9a793"
+trusted_content_hash = "sha256:e60118ff72a4f1aa14363ff002e44b4d7b65f2ad93977d5fae485484570b7d3c"
 
 [hooks.state."agent-status-bubble@agent-status-bubble:hooks/hooks.json:session_start:0:0"]
 trusted_hash = "sha256:af820c20d2ac00213612d589a59e3a6017448d1b4ad64cdaaf6b03e1037469c7"
@@ -583,7 +562,7 @@ trusted_hash = "sha256:fd70b03d3ed056ca7dd072d8406b576a79a3b96bd98a052bc704889a0
 
 [hooks.state."zstack@zstack-local:hooks/codex.json:session_start:0:0"]
 trusted_hash = "sha256:dc45640a586dd983007b30938e56c4b856b0bf5b98eb71dd620ddb444b9f187a"
-trusted_content_hash = "sha256:bcd787c41ecf326bcdf33f35f08f7fa2c386c6ed61961b45a465da89dac80c23"
+trusted_content_hash = "sha256:549f38b9d0a346ccdfd5c7650066165e91de2bd9ad0d1ac5968c4b4dda8e602b"
 
 [hooks.state."zstack@zstack-local:hooks/codex.json:session_end:0:0"]
 trusted_hash = "sha256:72261b8d37c9124d3b4e2e0d12036ea9bad3ca0b67343af66dd7cde5531b73f9"
@@ -679,6 +658,7 @@ agent-usage-reset-enabled = true
 worktree-upstream-refresh-mode = "best-effort"
 autoArchiveAfterDays = 30
 migratedFollowUpQueueToSteer = false
+conversationDetailMode = "STEPS_COMMANDS"
 
 [desktop.appearanceDarkChromeTheme]
 accent = "#cba6f7"
