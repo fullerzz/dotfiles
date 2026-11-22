@@ -1,9 +1,10 @@
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
+review_model = "gpt-6.2-astra"
 model_verbosity = "low"
 model_reasoning_summary = "auto"
 approval_policy = "on-request"
 sandbox_mode = "workspace-write"
-model_reasoning_effort = "medium"
+model_reasoning_effort = "xhigh"
 personality = "pragmatic"
 notify = [
   "/Users/zachfuller/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient",
@@ -26,6 +27,9 @@ goals = true
 js_repl = false
 local_thread_store_compression = false
 default_mode_request_user_input = true
+
+[features.code_mode]
+enabled = true
 
 [tui]
 notifications = true
@@ -305,7 +309,11 @@ enabled = false
 [mcp_servers.node_repl]
 args = []
 command = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
-env_vars = ["BROWSER_USE_ACCESS_EXECUTOR_ID", "BROWSER_USE_ACCESS_PIPE_PATH", "BROWSER_USE_ACCESS_VERIFYING_IDENTITY"]
+env_vars = [
+  "BROWSER_USE_ACCESS_EXECUTOR_ID",
+  "BROWSER_USE_ACCESS_PIPE_PATH",
+  "BROWSER_USE_ACCESS_VERIFYING_IDENTITY",
+]
 startup_timeout_sec = 120
 
 [mcp_servers.node_repl.env]
@@ -575,7 +583,7 @@ trusted_hash = "sha256:fd70b03d3ed056ca7dd072d8406b576a79a3b96bd98a052bc704889a0
 
 [hooks.state."zstack@zstack-local:hooks/codex.json:session_start:0:0"]
 trusted_hash = "sha256:dc45640a586dd983007b30938e56c4b856b0bf5b98eb71dd620ddb444b9f187a"
-trusted_content_hash = "sha256:87fe92c5d2ac1d1b968360f763e87f60f95f2619c985c575438140a12d6ea18a"
+trusted_content_hash = "sha256:bcd787c41ecf326bcdf33f35f08f7fa2c386c6ed61961b45a465da89dac80c23"
 
 [hooks.state."zstack@zstack-local:hooks/codex.json:session_end:0:0"]
 trusted_hash = "sha256:72261b8d37c9124d3b4e2e0d12036ea9bad3ca0b67343af66dd7cde5531b73f9"
@@ -716,6 +724,7 @@ writable_roots = [
   "/Users/zachfuller/Library/Caches/mise",
   "/Users/zachfuller/Library/pnpm/store/v11",
   "/Users/zachfuller/go/pkg/mod",
+  "/Users/zachfuller/.cache/checkouts",
 ]
 
 [shell_environment_policy.set]
