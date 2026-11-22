@@ -3,7 +3,8 @@
   "sounds": {
     "enabled": false
   },
-  "font": "BerkeleyMono Nerd Font Mono",
+  "font": "MonoLisaCode",
+  "font_weight": 300,
   "font_size": 15.0,
   "minimum_contrast": 1.0,
   "appearance": "dark",
