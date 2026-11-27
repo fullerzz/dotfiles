@@ -9,6 +9,7 @@ zig = "latest"
 slsa-verifier = "latest"
 minisign = "latest"
 fnox = "latest"
+"go:filippo.io/age/extra/age-plugin-pq" = "1.3.2"
 aube = "latest"
 prettier = "latest"
 "npm:hunkdiff" = "latest"
@@ -18,7 +19,7 @@ node = "lts"
 rust = "latest"
 "npm:@openai/codex" = { version = "latest", minimum_release_age = "1 hour", allow_builds = true }
 "npm:@playwright/cli" = "latest"
-cargo-binstall = "1.26.2"
+cargo-binstall = "1.28.0"
 "cargo:lumen" = "2"
 #"npm:@earendil-works/pi-coding-agent" = { version = "latest", minimum_release_age = "1 hour", allow_builds = true }
 shellcheck = "0.11.0"
@@ -29,8 +30,10 @@ mr-boxington = { version = "latest", postinstall = "mbx setup --yes" }
 "npm:defuddle" = "latest"
 "npm:knap" = "latest"
 java = "lts"
-"github:akitaonrails/ai-memory" = "3.3.1"
+"github:akitaonrails/ai-memory" = { version = "3.6.3", minimum_release_age = "8 hours" }
 "go:tuios.dev/sketch/cmd/sketch" = "latest"
+uv = "latest"
+"npm:obsidian-headless" = "latest"
 
 [tasks.build]
 run = 'echo "running build tasks"'
