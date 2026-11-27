@@ -62,3 +62,6 @@ end
 
 -- Press Ctrl+A twice to send Ctrl+A to the terminal.
 rex.bind("ctrl+a>ctrl+a", "pane.send_key", { key = "ctrl+a" })
+
+-- rex-sesh session picker (ctrl+a>shift+t); see sesh.lua beside this file.
+require("sesh")
