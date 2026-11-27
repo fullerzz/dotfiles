@@ -15,7 +15,12 @@ preview-features = [
     "venv-safe-clear",
 ]
 
+link-mode = "clone"
+
 [pip]
 strict = true
 verify-hashes = true
-link-mode = "hardlink"
+link-mode = "clone"
+
+[audit]
+malware-check = true
