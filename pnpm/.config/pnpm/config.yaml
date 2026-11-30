@@ -1,4 +1,29 @@
 blockExoticSubdeps: true
 enableGlobalVirtualStore: true
-minimumReleaseAge: 60
-packageImportMethod: hardlink
+minimumReleaseAge: 1440
+packageImportMethod: auto
+minimumReleaseAgeExclude:
+  - "@openai/codex"
+globalPackagesConfig:
+  permissions:
+    "@google/genai":
+      build: true
+    "@pnpm/exe":
+      build: true
+    "argon2":
+      build: true
+    "bun":
+      build: true
+    "esbuild":
+      build: true
+    "koffi":
+      build: true
+    "node-pty":
+      build: true
+    "protobufjs":
+      build: false
+    "puppeteer":
+      build: true
+  minimumReleaseAgeExclude:
+    - "@openai/codex"
+    - "@aws-sdk/credential-provider-web-identity@3.972.45"
