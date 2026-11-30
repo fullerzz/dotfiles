@@ -10,3 +10,11 @@ repos:
     rev: v1.10.1
     hooks:
       - id: betterleaks
+  - repo: local
+    hooks:
+      - id: update-brewfile
+        name: Update Brewfile
+        language: system
+        entry: brew bundle dump --force --file=Brewfile
+        pass_filenames: false
+        always_run: true
